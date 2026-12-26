@@ -3,7 +3,7 @@
   "slug": "terax-ai",
   "repoUrl": "https://github.com/crynta/terax-ai",
   "source": "api",
-  "lastSuccessAt": "2026-12-01T18:29:43.657Z",
+  "lastSuccessAt": "2026-12-26T09:34:45.491Z",
   "partialFailures": [
     {
       "at": "2026-12-01T14:51:29.884Z",
@@ -26,7 +26,7 @@
       "reason": "tree: api.github.com skipped for this run (rate limited); releases: api.github.com skipped for this run (rate limited)"
     }
   ],
-  "sourceDescription": "Lightweight (7MB) terminal-first AI-native development environment",
+  "sourceDescription": "Lightweight (15MB) terminal-first agentic development environment ",
   "github": {
     "html": {
       "license": "Apache-2.0",
@@ -34,17 +34,17 @@
       "topics": []
     },
     "sync": {
-      "syncedAt": "2026-12-01T18:29:43.657Z",
+      "syncedAt": "2026-12-26T09:34:45.491Z",
       "source": "api"
     },
     "repository": {
       "full_name": "crynta/terax-ai",
-      "stargazers_count": 9507,
-      "forks_count": 1075,
-      "open_issues_count": 517,
+      "stargazers_count": 9538,
+      "forks_count": 1082,
+      "open_issues_count": 527,
       "language": "TypeScript",
-      "pushed_at": "2026-12-01T00:09:21Z",
-      "updated_at": "2026-12-01T17:10:55Z",
+      "pushed_at": "2026-12-25T23:13:55Z",
+      "updated_at": "2026-12-26T07:38:43Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -53,21 +53,29 @@
         "name": "Apache-2.0"
       },
       "topics": [
+        "ade",
         "agents",
         "ai",
         "code-editor",
+        "ide",
         "libghostty",
         "linux",
         "macos",
-        "reactjs",
         "rust",
+        "solidjs",
         "tauri",
         "terminal",
         "webgpu",
         "windows"
-      ]
+      ],
+      "created_at": "2026-04-21T18:33:12Z",
+      "owner": {
+        "login": "crynta",
+        "type": "User",
+        "html_url": "https://github.com/crynta"
+      }
     },
-    "latestReleaseAt": "2026-10-16T11:55:46Z",
+    "latestReleaseAt": "2026-12-24T02:44:49Z",
     "homepage": "https://terax.app"
   },
   "health": {
@@ -93,17 +101,20 @@
         "label": "GitHub Releases",
         "url": "https://github.com/crynta/terax-ai/releases/latest",
         "facts": {
-          "tag": "v0.9.0",
+          "tag": "v1.0.1",
           "assets": [
-            "Terax-0.9.0-1.x86_64.rpm",
-            "Terax_0.9.0_amd64.AppImage",
-            "Terax_0.9.0_amd64.deb"
+            "Terax-1.0.1-1.aarch64.rpm",
+            "Terax-1.0.1-1.x86_64.rpm",
+            "Terax_1.0.1_aarch64.AppImage",
+            "Terax_1.0.1_amd64.AppImage",
+            "Terax_1.0.1_amd64.deb",
+            "Terax_1.0.1_arm64.deb"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/crynta/terax-ai/releases/tag/v0.9.0",
-          "fetchedAt": "2026-12-01T17:02:12.015Z"
+          "url": "https://github.com/crynta/terax-ai/releases/tag/v1.0.1",
+          "fetchedAt": "2026-12-26T09:34:42.849Z"
         }
       },
       {
@@ -112,16 +123,16 @@
         "label": "GitHub Releases",
         "url": "https://github.com/crynta/terax-ai/releases/latest",
         "facts": {
-          "tag": "v0.9.0",
+          "tag": "v1.0.1",
           "assets": [
-            "Terax_0.9.0_aarch64.dmg",
-            "Terax_0.9.0_x64.dmg"
+            "Terax_1.0.1_aarch64.dmg",
+            "Terax_1.0.1_x64.dmg"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/crynta/terax-ai/releases/tag/v0.9.0",
-          "fetchedAt": "2026-12-01T17:02:12.015Z"
+          "url": "https://github.com/crynta/terax-ai/releases/tag/v1.0.1",
+          "fetchedAt": "2026-12-26T09:34:42.849Z"
         }
       },
       {
@@ -130,16 +141,16 @@
         "label": "GitHub Releases",
         "url": "https://github.com/crynta/terax-ai/releases/latest",
         "facts": {
-          "tag": "v0.9.0",
+          "tag": "v1.0.1",
           "assets": [
-            "Terax_0.9.0_x64-setup.exe",
-            "Terax_0.9.0_x64_en-US.msi"
+            "Terax_1.0.1_x64-setup.exe",
+            "Terax_1.0.1_x64_en-US.msi"
           ]
         },
         "provenance": {
           "source": "github-releases",
-          "url": "https://github.com/crynta/terax-ai/releases/tag/v0.9.0",
-          "fetchedAt": "2026-12-01T17:02:12.015Z"
+          "url": "https://github.com/crynta/terax-ai/releases/tag/v1.0.1",
+          "fetchedAt": "2026-12-26T09:34:42.849Z"
         }
       },
       {
@@ -150,7 +161,7 @@
         "facts": {
           "repository": "aur",
           "package": "terax-ai-bin",
-          "version": "0.9.0",
+          "version": "1.0.1",
           "project": "terax-ai",
           "match": "project-name",
           "versionMatchesRelease": true
@@ -158,7 +169,7 @@
         "provenance": {
           "source": "repology",
           "url": "https://repology.org/project/terax-ai/versions",
-          "fetchedAt": "2026-12-01T18:29:40.274Z"
+          "fetchedAt": "2026-12-26T09:34:42.849Z"
         }
       }
     ],
