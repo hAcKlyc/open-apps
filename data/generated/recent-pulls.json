@@ -1,78 +1,78 @@
 {
-  "generatedAt": "2026-12-13T18:51:53.922Z",
+  "generatedAt": "2026-12-27T10:57:30.986Z",
   "repository": "tortuvshin/open-apps",
   "pulls": [
     {
-      "number": 489,
-      "title": "Update the existing Pagekin listing and canonical links",
-      "url": "https://github.com/tortuvshin/open-apps/pull/489",
-      "author": "EthanYoQ",
-      "authorUrl": "https://github.com/EthanYoQ",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/257484394?v=4",
-      "mergedAt": "2026-12-09T13:07:12Z"
+      "number": 472,
+      "title": "Add NotchMuse",
+      "url": "https://github.com/tortuvshin/open-apps/pull/472",
+      "author": "ztongxue3-wq",
+      "authorUrl": "https://github.com/ztongxue3-wq",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/313460658?v=4",
+      "mergedAt": "2026-12-26T17:16:12Z"
     },
     {
-      "number": 478,
-      "title": "Add OpenWick to Open App Scout",
-      "url": "https://github.com/tortuvshin/open-apps/pull/478",
-      "author": "Shawebit",
-      "authorUrl": "https://github.com/Shawebit",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/91521433?v=4",
-      "mergedAt": "2026-12-05T10:44:38Z"
+      "number": 491,
+      "title": "Add ProPR to developer tools",
+      "url": "https://github.com/tortuvshin/open-apps/pull/491",
+      "author": "integry",
+      "authorUrl": "https://github.com/integry",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/829273?v=4",
+      "mergedAt": "2026-12-26T17:16:04Z"
     },
     {
-      "number": 473,
-      "title": "Add Knovum to Open App Scout",
-      "url": "https://github.com/tortuvshin/open-apps/pull/473",
-      "author": "madebyzan",
-      "authorUrl": "https://github.com/madebyzan",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/37948383?v=4",
-      "mergedAt": "2026-12-04T13:32:15Z"
+      "number": 500,
+      "title": "Add Widefleet",
+      "url": "https://github.com/tortuvshin/open-apps/pull/500",
+      "author": "jonathanlaib",
+      "authorUrl": "https://github.com/jonathanlaib",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/97909228?v=4",
+      "mergedAt": "2026-12-26T17:15:56Z"
     },
     {
-      "number": 400,
-      "title": "Add: rfig",
-      "url": "https://github.com/tortuvshin/open-apps/pull/400",
-      "author": "tamia6",
-      "authorUrl": "https://github.com/tamia6",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/26223158?v=4",
-      "mergedAt": "2026-12-01T16:59:57Z"
+      "number": 510,
+      "title": "Add Notchi to Productivity",
+      "url": "https://github.com/tortuvshin/open-apps/pull/510",
+      "author": "cyrus-cai",
+      "authorUrl": "https://github.com/cyrus-cai",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/91727456?v=4",
+      "mergedAt": "2026-12-26T17:15:49Z"
     },
     {
-      "number": 434,
-      "title": "Add SoundVisualizer",
-      "url": "https://github.com/tortuvshin/open-apps/pull/434",
-      "author": "amophi",
-      "authorUrl": "https://github.com/amophi",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/200032178?v=4",
-      "mergedAt": "2026-12-01T16:59:51Z"
+      "number": 514,
+      "title": "Add kruftle project information to records",
+      "url": "https://github.com/tortuvshin/open-apps/pull/514",
+      "author": "anidotnet",
+      "authorUrl": "https://github.com/anidotnet",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/696662?v=4",
+      "mergedAt": "2026-12-26T17:15:42Z"
     },
     {
-      "number": 450,
-      "title": "Add LumaView to Open App Scout",
-      "url": "https://github.com/tortuvshin/open-apps/pull/450",
-      "author": "ixiehao",
-      "authorUrl": "https://github.com/ixiehao",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/33593165?v=4",
-      "mergedAt": "2026-12-01T16:59:45Z"
+      "number": 521,
+      "title": "Add Horizon One Android browser",
+      "url": "https://github.com/tortuvshin/open-apps/pull/521",
+      "author": "Webforgelabs-projects",
+      "authorUrl": "https://github.com/Webforgelabs-projects",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/362004428?v=4",
+      "mergedAt": "2026-12-26T17:15:34Z"
     },
     {
-      "number": 453,
-      "title": "Add ReNotify, a notification history app for Android",
-      "url": "https://github.com/tortuvshin/open-apps/pull/453",
-      "author": "Bahoz420",
-      "authorUrl": "https://github.com/Bahoz420",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/211800547?v=4",
-      "mergedAt": "2026-12-01T16:59:39Z"
+      "number": 522,
+      "title": "Add Graphite Flow Android notes app",
+      "url": "https://github.com/tortuvshin/open-apps/pull/522",
+      "author": "Webforgelabs-projects",
+      "authorUrl": "https://github.com/Webforgelabs-projects",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/362004428?v=4",
+      "mergedAt": "2026-12-26T17:15:27Z"
     },
     {
-      "number": 454,
-      "title": "Add SwarmHub",
-      "url": "https://github.com/tortuvshin/open-apps/pull/454",
-      "author": "conrader",
-      "authorUrl": "https://github.com/conrader",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/8105013?v=4",
-      "mergedAt": "2026-12-01T16:59:32Z"
+      "number": 538,
+      "title": "Add Natrium, a Nano (XNO) wallet for Android and iOS, to Finance",
+      "url": "https://github.com/tortuvshin/open-apps/pull/538",
+      "author": "dhyabi2",
+      "authorUrl": "https://github.com/dhyabi2",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/32069256?v=4",
+      "mergedAt": "2026-12-26T17:15:20Z"
     }
   ]
 }
