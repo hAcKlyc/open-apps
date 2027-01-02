@@ -3,7 +3,7 @@
   "slug": "speakoflow",
   "repoUrl": "https://github.com/AbhishekBarali/SpeakoFlow",
   "source": "api",
-  "lastSuccessAt": "2026-12-01T18:28:38.937Z",
+  "lastSuccessAt": "2027-01-02T09:59:22.479Z",
   "partialFailures": [
     {
       "at": "2026-09-29T13:21:26.100Z",
@@ -31,16 +31,16 @@
       "reason": "tree: api.github.com skipped for this run (rate limited); releases: api.github.com skipped for this run (rate limited)"
     }
   ],
-  "sourceDescription": "Free, open-source offline voice dictation for Windows, macOS, and Linux. A Wispr Flow alternative with an AI assistant that can read your screen on request and answer questions.",
+  "sourceDescription": "A voice agent for Windows, macOS and Linux. It reads your screen when you ask, takes meeting notes, talks with you and writes in any app. Free, and works offline.",
   "github": {
     "repository": {
       "full_name": "AbhishekBarali/SpeakoFlow",
-      "stargazers_count": 411,
-      "forks_count": 47,
-      "open_issues_count": 16,
+      "stargazers_count": 439,
+      "forks_count": 52,
+      "open_issues_count": 21,
       "language": "Rust",
-      "pushed_at": "2026-10-31T12:35:17Z",
-      "updated_at": "2026-11-30T16:29:20Z",
+      "pushed_at": "2026-12-29T04:11:26Z",
+      "updated_at": "2027-01-01T15:41:00Z",
       "archived": false,
       "disabled": false,
       "default_branch": "main",
@@ -68,12 +68,18 @@
         "whisper-cpp",
         "wispr-flow-alternative",
         "wisprflow-alternative"
-      ]
+      ],
+      "created_at": "2026-06-17T14:48:08Z",
+      "owner": {
+        "login": "AbhishekBarali",
+        "type": "User",
+        "html_url": "https://github.com/AbhishekBarali"
+      }
     },
     "latestReleaseAt": "2026-10-21T10:17:35Z",
     "homepage": "https://www.speakoflow.com",
     "sync": {
-      "syncedAt": "2026-12-01T18:28:38.937Z",
+      "syncedAt": "2027-01-02T09:59:22.479Z",
       "source": "api"
     },
     "html": {
